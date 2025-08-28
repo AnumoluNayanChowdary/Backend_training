@@ -1,0 +1,8 @@
+{
+  "empname": "empName",
+  "department": "department",
+  "salary": "salary",
+  "creatorid": "creatorId",
+  "clientid": "clientId",
+  "enable": "enable"
+}
